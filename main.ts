@@ -2,6 +2,7 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+// Program ini menyalin POST.json (URL post X) ke /output.
 const here: string = dirname(fileURLToPath(import.meta.url));
 const src: string = join(here, "POST.json");
 const outDir: string = "/output";
